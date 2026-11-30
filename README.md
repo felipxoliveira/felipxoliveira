@@ -134,7 +134,7 @@ Implementação de um servidor DNS local utilizando Debian GNU/Linux 13 e Pi-hol
 - Diagnóstico de erros SMTP, SPF e DKIM.
 - Atendimento e resolução de demandas técnicas.
 
-### Analista de Suporte — StruturaNet
+### Analista de Suporte — Dialogo Engenharia
 
 **Outubro de 2024 — Março de 2026**
 
